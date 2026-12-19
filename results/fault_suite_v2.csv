@@ -1,0 +1,5 @@
+fault,detection_pct,false_alarm_pct,time_to_detect_h
+step,100.0,0.87,0.0
+ramp,100.0,0.87,12.0
+cooling_loss,100.0,0.87,11.5
+overload,62.7,0.87,27.5
